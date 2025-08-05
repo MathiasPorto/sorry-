@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Desculpe a ausência</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #cce6ff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 4rem;
+      color: #003366;
+      margin-bottom: 40px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    button, a {
+      padding: 15px 25px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .nao {
+      background-color: #e0e0e0;
+      color: #333;
+    }
+
+    .sim {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .sim:hover, .nao:hover {
+      transform: scale(1.05);
+      opacity: 0.95;
+    }
+
+    #resposta {
+      margin-top: 30px;
+      font-size: 2rem;
+      color: #003366;
+    }
+  </style>
+</head>
+<body>
+  <h1>Desculpe a ausência 🥺</h1>
+  <div class="buttons">
+    <button class="nao" onclick="mostrarTriste()">não</button>
+    <a class="sim" href="https://wa.me/5511934398720" target="_blank">Sim</a>
+  </div>
+  <div id="resposta"></div>
+
+  <script>
+    function mostrarTriste() {
+      document.getElementById("resposta").textContent = "😢";
+    }
+  </script>
+</body>
+</html>
